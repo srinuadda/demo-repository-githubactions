@@ -3,18 +3,20 @@ on: workflow_dispatch
 jobs:
   build:
     runs-on: ubuntu-latest
-    steps:
-      - name: build step
-	    run: echo "A demo build" 
-	   
+	steps:
+	  - name: build step
+	    run: echo "A Demo Build"
+
   test:
     runs-on: ubuntu-latest
 	steps:
-	  - name: Test phase
-	    run: echo "Running test cases"
+	  - name: Test Phase
+		run: echo "RUnning test cases"
 
-  deploy:
-    runs-on: ubuntu-latest
-	steps:
-     - name: Deploy the APP 
+ Deploy:
+   runs-on: ubuntu-latest
+   steps:
+     - name: Deploy the APP
 	   run: echo "Deploying the app"
+	   
+ 
